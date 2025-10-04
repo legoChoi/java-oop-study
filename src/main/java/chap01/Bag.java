@@ -1,3 +1,5 @@
+package chap01;
+
 public class Bag {
 
     private Long amount;
